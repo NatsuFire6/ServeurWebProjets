@@ -65,4 +65,4 @@ if ! python3 -c "import bs4" &> /dev/null; then
     python3 -m pip install --user bs4
 fi
 
-python3 launch_servers.py
+python3 launch_servers.py #ou python launch_servers.py

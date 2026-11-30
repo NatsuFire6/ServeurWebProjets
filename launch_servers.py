@@ -4,4 +4,4 @@ import subprocess
 subprocess.Popen(["node", "server.js"])
 
 # Lancer serveur Python (Flask)
-subprocess.Popen(["python3", "fetchLien/server.py"])
+subprocess.Popen(["py", "fetchLien/server.py"])
